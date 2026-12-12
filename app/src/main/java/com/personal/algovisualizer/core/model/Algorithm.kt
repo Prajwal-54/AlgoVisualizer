@@ -31,7 +31,7 @@ data class VisualizerState(
     val currentStep: Int = 0,
     val totalSteps: Int = 0,
     val speedMs: Long = 300L,
-    val statusMessage: String = "Ready to start visualization"
+    val statusMessage: String = "Start visualization"
 )
 
 sealed interface VisualizerControlEvent {
